@@ -44,7 +44,7 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * should be able to modify the changes in the castle(if any).
 
-* should be able to pick the objects accurately.
+* should be able to pick the materials accurately.
 
 * The Bot must be made safe.
 
