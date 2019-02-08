@@ -72,7 +72,7 @@ Aesthetics	|  0	|  0	          | 0	    | -         |  0
 ### Problem Definition Version 
 **1.1 Basic definition**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and castle built should be aesthetic to the user.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in material,should be stable,should be able to pick the materials accurately,Maintain the aesthetics of the castle built.
 
 
 **1.2 Identify the constraints**
@@ -87,8 +87,8 @@ Design a castle building robot suitable for almost all the age groups which shou
 
 **Problem Definition Version 1.2**
 
-> Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
-Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely. 
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
+Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,The bot should be in a crane shape. 
 
 **Functions :**
 
@@ -100,7 +100,6 @@ Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the pr
 **Problem Definition Version 1.3**
 
 Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
-Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely. 
-It should include features like two blocks being placed simultaneously, having a good grip with the ground for perfection, attain evenness, allow the user to be alerted frequently about the movement of it. It should be terrain movable.
+Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,The bot should be in a crane shape. It should include features like two blocks being placed simultaneously, having a good grip with the ground for perfection, attain evenness, allow the user to be alerted frequently about the movement of it. It should be terrain movable.
 
  
