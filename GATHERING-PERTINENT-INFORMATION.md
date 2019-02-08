@@ -94,7 +94,7 @@ RCA connectors – are often used for audio, low-resolution composite video sign
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
 
-Cost Estimation for the machine
+# Cost Estimation for the machine
 Looking at the market quality,efficiency,built quality and user friendliness of the product the machine would cost around 3000 to 5000 Rupees.
 
 
