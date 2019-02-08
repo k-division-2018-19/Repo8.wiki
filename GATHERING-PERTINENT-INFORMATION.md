@@ -20,6 +20,8 @@ The main parts of the builder robot are the sensory systems, locomotor systems, 
 
 ### 2. CASTLE BUILDING ROBOT CRANE.
 This robotic crane can build a house in just two day fast brick robotics created the haclrian X this 30 meter crane is attached to a truck and can lay bricks with lighting speed to 1,000 bricks an Hour its cost nearly $ million to develop. It could hit construction sites in one year. 
+
+![abc](https://user-images.githubusercontent.com/47128001/52457960-978f3b00-2b82-11e9-9ba1-7415fca71b46.jpg)
  
 
 
