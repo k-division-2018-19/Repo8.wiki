@@ -65,11 +65,10 @@ Sl. No.|	Components/Parts used|	Mechanisms/Working principal identified	|Links
 3.|    IR-sensor (Electronic)	| An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings | https://www.instructables.com/id/Infrared-Fighting-Tank/
 4.|    Servomotor (Mechanical)	| A servo motor is an electrical device which can push or rotate an object with great precision|	-
 5.|    Circuit Board (Electronic)	| The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.	| https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/
-
 6.|    Jumper wires                      | jumper wire is a conducting wire used to transfer electrical signals between two points in a circuit  | 	
 7.|    Breadboard	| A breadboard is used to make up temporary circuits for testing or to try out an idea.|	
 8.|    Wire stripper	| Used to remove insulation from electrical wires.|	
-9.|    Stepper motor	| Stepper motors are DC motors that move in discrete steps. It helps in very precise positioning and/or speed control.|	
+9.|    Stepper motor	| Stepper motors are DC motors that move in discrete steps. It helps in very precise positioning and/or speed control.   |	
 			
 			
 			
