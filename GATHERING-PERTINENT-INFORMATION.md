@@ -22,6 +22,39 @@ The main parts of the builder robot are the sensory systems, locomotor systems, 
 This robotic crane can build a house in just two day fast brick robotics created the haclrian X this 30 meter crane is attached to a truck and can lay bricks with lighting speed to 1,000 bricks an Hour its cost nearly $ million to develop. It could hit construction sites in one year. 
 
 ![abc](https://user-images.githubusercontent.com/47128001/52457960-978f3b00-2b82-11e9-9ba1-7415fca71b46.jpg)
+
+### DIY projects on missile launchers are 👍 
+
+1. https://www.instructables.com/id/Building-the-Builder-Robot/
+The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. 
+These instructions describes the steps to but together the robot from 3D printed files. Instructions are also included on how to assemble
+the electronic systems of the robot. The intention is that it should be possible to build the robot by following the steps.
+The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the 
+Ikaros system.
+     *Sensory Systems
+     *Locomotion System
+     *Arm and Gripper
+     *On Board Computers
+     *Ikaros Control System.
+
+2.https://in.video.search.yahoo.com/video/play;_ylt=AwrtSRiIXlxcCrEAdr_mHAx.;_ylu=X3oDMTByNDV2czA1BHNlYwNzcgRzbGsDdmlkBHZ0aWQDBGdwb3MDOQ--?p=building+a+castle+using+a+robot+diy&vid=88c9e6a042754f7872f10d515349575d&turl=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOVP.dFoO7Rl3RcdB9QMkHsiWdQEsDh%26pid%3D15.1%26h%3D225%26w%3D300%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DgY2HuDMbDpw&tit=DIY+robot+arm+%2C+How+to+make+a+powerful+robotic+arm&c=8&h=225&w=300&l=812&sigr=11bkte7uo&sigt=11i7gh7ni&sigi=12rgg5jpm&age=1543136391&fr2=p%3As%2Cv%3Av&fr=mcafee&tt=b
+This is one of the easiest diy project that can be done in short which behave as a robot arm indeed and the mechanism which helps 
+in lifting the object and placing at the required distances
+
+3.https://in.video.search.yahoo.com/video/play;_ylt=AwrPhts8bVxcdjsAOGHmHAx.;_ylu=X3oDMTByZjF2ZHFmBHNlYwNzcgRzbGsDdmlkBHZ0aWQDBGdwb3MDNw--?p=mini+handmade+jcb%27s&vid=e0c7bb9f25561e04f17150b3d99d2777&turl=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOVP.oCzwIVSWWEuGZjzmPWJi5gHgFo%26pid%3D15.1%26h%3D360%26w%3D480%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNmN72r8vMqs&tit=home+made+excavator+for+kids&c=6&h=360&w=480&l=90&sigr=11bu5cvsi&sigt=10stv98gc&sigi=12r3scpt7&age=1445196708&fr2=p%3As%2Cv%3Av&fr=mcafee&tt=b
+Excavator for the kids, for the dimensions I used a toy excavator.
+In auto-cad It made a drawing with the measured sizes, and then scaled it up tot the right size.one of the greatest castle building toy for kids.
+
+4.https://in.video.search.yahoo.com/video/play;_ylt=AwrPhtpjblxcNikAVUzmHAx.;_ylu=X3oDMTByZWc0dGJtBHNlYwNzcgRzbGsDdmlkBHZ0aWQDBGdwb3MDMQ--?p=castle+building+robot&vid=8d3fa42c826c5c04a12dbe8537fa62c2&turl=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOVP.LFAuVNLcwVNypBodXxP3TAEsDh%26pid%3D15.1%26h%3D225%26w%3D300%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DP8XFsakDn-k&tit=Termite+robots+build+castles+with+no+human+help&c=0&h=225&w=300&l=71&sigr=11bcruvik&sigt=11fhnb0ci&sigi=12rnnatrp&age=1392318003&fr2=p%3As%2Cv%3Av&fr=mcafee&tt=b.
+***
+
+CINEMA MADE-OF:
+Robotic bricklayers designed by researchers at Harvard University can work without plans to build pre-designed structuresone of the fastest technology to build a castle indeed which can build wonderful castles in less time and with greater accuracy and less time.
+
+5.https://in.video.search.yahoo.com/video/play;_ylt=AwrtFiNsdVxczBsAqg7mHAx.;_ylu=X3oDMTBzMmE0cGszBHNlYwNzcgRzbGsDdmlkBHZ0aWQDBGdwb3MDNTM-?p=mini+man+made+jcb+robots+diy&vid=808090c5cb092254eef3bc4a7fd78902&turl=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOVP.lqgJLIgCuUi0GJcIKJD9SgHgFo%26pid%3D15.1%26h%3D360%26w%3D480%26c%3D7%26rs%3D1&rurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQeg0y5AAmtI&tit=Syringe+Actuated+Mechanical+Arm&c=52&h=360&w=480&l=80&sigr=11b3rkb4s&sigt=10vji5eqe&sigi=12rkn7tqp&age=1245363362&fr2=p%3As%2Cv%3Av&fr=mcafee&tt=b .
+This was a school project where we had to design and build a syringe robot/mechanical arm that had four joints and could stack wooden blocks into a pyramid. It works pretty well, although the gripper is more complicated than it could be.
+
+
  
 
 
