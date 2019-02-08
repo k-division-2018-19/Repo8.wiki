@@ -18,14 +18,14 @@ sl.no|Questions such as	|This question helps the designer to
 6	|What should be the cost of the bot?	                        |Identify constraints
 7	|What should be the size of the castle building robot?	
 8	|What should be the shape of the bot?	
-9	|How should the bot be controlled?	
+9	|How should the bot be controlled?	                        |Establish functions
 10	|what input energy should be supplied to run the bot?	
 11	|what should be the height of the castle to be build by the bot?	
 12	|what should be the shape of the castle to be built?	
 13      |Should the bot be rugged one?	
 14	|What condition shoud the bot use to build a castle?	
 15	|How many units of blocks should the bot use to build a castle ?	
-16	|What are the other features expected?	                         |Establish functions
+16	|What are the other features expected?	                         
 
 
 **Following Was The Information Obtained Through Basic Research And Customer Interaction**
