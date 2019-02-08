@@ -12,6 +12,8 @@ Benefits of castle building robot:-
 ## Existing solutions for the problem
 ### 1.BUILDER ROBOT
 The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. These instructions describes the steps to but together the robot from 3D printed files. Instructions are also included on how to assemble the electronic systems of the robot. The intention is that it should be possible to build the robot by following the steps.
+
+![xyz](https://user-images.githubusercontent.com/47128001/52457911-3b2c1b80-2b82-11e9-8094-c621569e1c8b.jpg)
  
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010). Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.The locomotion system uses a holonomic drive system with four Mecanum wheels mounted on servos. This allows the robot to move in any direction on the ground.The arm has five degrees of freedom and a gripper that allows it to pick up and manipulate objects. The arm and gripper is controlled using seven servos. Each servo system provides feedback about the current position of each joint.The Builder Robot has a Mac Mini on board that is modified to run off battery. There is an Arduino Mega that is used to control the LED strip around the body of the robot.
 
