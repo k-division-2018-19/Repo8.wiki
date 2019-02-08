@@ -6,7 +6,7 @@
 
 **Clients:** Mr. Manikanta 
 
-**Users:** All age groups : Children to adults.
+**Users:** All age groups.
 
 sl.no|Questions such as	|This question helps the designer to
 |-|-|-
@@ -23,7 +23,7 @@ sl.no|Questions such as	|This question helps the designer to
 11	|what should be the height of the castle to be build by the bot?	
 12	|what should be the shape of the castle to be built?	
 13      |Should the bot be rugged one?	
-14	|What condition shoud the bot use to build a castle?	
+14	|What condition should the bot use to build a castle?	
 15	|How many units of blocks should the bot use to build a castle ?	
 16	|What are the other features expected?
                       
@@ -44,7 +44,7 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * should be able to modify the changes in the castle(if any).
 
-* should be able to pick the objectives accurately.
+* should be able to pick the objects accurately.
 
 * The Bot must be made safe.
 
@@ -52,34 +52,36 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * The Bot must be child friendly.
 
+* Maintaining the aesthetics of the product.
+
 ### Identify client's objectives
 Sl.no.|	Objectives
 -|-
-1	|Safety
-2	|Portability
-3	|Affordability
+1	|build a castle neatly
+2	|accuracy of the castle material
+3	|stable
 4	|Aesthetics
 
 **1.2 Pair wise comparison chart (PCC)**
 priority among various objects is set through a technique called pair-wise comparison chart(PCC) 
 
-Objectives|Safety|Portability|affordability|Aesthetics|Score
+Objectives|build a castle|accuracy|stable|Aesthetics|Score
 -|-|-|-|-|-
-Safety  	| -	|  1	          | 1	    |  1	|  3
-Portability	|  0	| -	          | 0	    |  1	|  1
-affordability	|  0	|  1	          | -       |  1        |  2
+build castle neatly  	| -	|  1	          | 1	    |  1	|  3
+accuracy	|  0	| -	          | 0	    |  1	|  1
+stable	|  0	|  1	          | -       |  1        |  2
 Aesthetics	|  0	|  0	          | 0	    | -         |  0
 
 **Rank the objectives in decreasing order of the importance**
- * Safety
- * Affordability
- * Portability
+ * Build a castle neatly
+ * accuracy to pick the material
+ * stability
  * Aesthetics
 
 ### Problem Definition Version 
 **1.1 Basic definition**
 
-Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use  and should be aesthetic to the user.
 
 
 **1.2 Identify the constraints**
@@ -92,10 +94,10 @@ Design a castle building robot suitable for almost all the age groups which shou
 
 **Problem Definition Version 1.2**
 
-Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. 
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. 
 
 **Problem Definition Version 1.3**
 
-Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. It should include extra features like two blocks being placed simultaneously, base having a good grip with the ground for perfection to be maintained and attain evenness and allow the user to be alerted frequently about the movement of it. It should be terrain movable.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. It should include extra features like two blocks being placed simultaneously, base having a good grip with the ground for perfection to be maintained and attain evenness and allow the user to be alerted frequently about the movement of it. It should be terrain movable.
 
  
