@@ -9,12 +9,12 @@ Benefits of castle building robot:-
 * Flexibility
 * speed Reliability
 
-Existing solutions for the problem
-1.BUILDER ROBOT
+## Existing solutions for the problem
+### 1.BUILDER ROBOT
 The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. These instructions describes the steps to but together the robot from 3D printed files. Instructions are also included on how to assemble the electronic systems of the robot. The intention is that it should be possible to build the robot by following the steps.
  
-### 1. PICK AND PLACE ROBOT.
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010). Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.The locomotion system uses a holonomic drive system with four Mecanum wheels mounted on servos. This allows the robot to move in any direction on the ground.The arm has five degrees of freedom and a gripper that allows it to pick up and manipulate objects. The arm and gripper is controlled using seven servos. Each servo system provides feedback about the current position of each joint.The Builder Robot has a Mac Mini on board that is modified to run off battery. There is an Arduino Mega that is used to control the LED strip around the body of the robot.
+
 
 ### 2. CASTLE BUILDING ROBOT CRANE.
 This robotic crane can build a house in just two day fast brick robotics created the haclrian X this 30 meter crane is attached to a truck and can lay bricks with lighting speed to 1,000 bricks an Hour its cost nearly $ million to develop. It could hit construction sites in one year. 
