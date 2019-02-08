@@ -25,7 +25,14 @@ sl.no|Questions such as	|This question helps the designer to
 13      |Should the bot be rugged one?	
 14	|What condition shoud the bot use to build a castle?	
 15	|How many units of blocks should the bot use to build a castle ?	
-16	|What are the other features expected?	                         
+16	|What are the other features expected?
+
+
+**Objectives**
+* Build a castle neatly.
+* should be stable.
+* should be able to modify the changes in the castle(if any).
+* should be able to pick the objectives accurately.                        
 
 
 **Following Was The Information Obtained Through Basic Research And Customer Interaction**
