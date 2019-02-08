@@ -26,14 +26,7 @@ sl.no|Questions such as	|This question helps the designer to
 14	|What condition shoud the bot use to build a castle?	
 15	|How many units of blocks should the bot use to build a castle ?	
 16	|What are the other features expected?
-
-
-**Objectives**
-* Build a castle neatly.
-* should be stable.
-* should be able to modify the changes in the castle(if any).
-* should be able to pick the objectives accurately.                        
-
+                      
 
 **Following Was The Information Obtained Through Basic Research And Customer Interaction**
 
@@ -44,11 +37,20 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 3	|Based on the materials used.                                      | Use the resources wisely and in a systematic matter with the given resources itself
 
 ### 1.1 Prepare a list of design objectives
-a. The Bot must be made safe.
 
-b. The Bot must be affordable.
+* Build a castle neatly.
 
-c. The Bot must be child friendly.
+* should be stable.
+
+* should be able to modify the changes in the castle(if any).
+
+* should be able to pick the objectives accurately.
+
+* The Bot must be made safe.
+
+* The Bot must be affordable.
+
+* The Bot must be child friendly.
 
 ### Identify client's objectives
 Sl.no.|	Objectives
