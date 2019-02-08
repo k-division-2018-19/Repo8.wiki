@@ -18,14 +18,13 @@ sl.no|Questions such as	|This question helps the designer to
 6	|What should be the cost of the bot?	                        |Identify constraints
 7	|What should be the size of the castle building robot?	
 8	|What should be the shape of the bot?	
-9	|How should the bot be controlled?	                        |Establish functions
-10	|what input energy should be supplied to run the bot?	
-11	|what should be the height of the castle to be build by the bot?	
-12	|what should be the shape of the castle to be built?	
-13      |Should the bot be rugged one?	
-14	|What condition should the bot use to build a castle?	
-15	|How many units of blocks should the bot use to build a castle ?	
-16	|What are the other features expected?
+9	|How should the bot be controlled?	                        |Establish functions	
+10	|what should be the height of the castle to be build by the bot?	
+11	|what should be the shape of the castle to be built?	
+12      |Should the bot be rugged one?	
+13	|What condition should the bot use to build a castle?	
+14	|How many units of blocks should the bot use to build a castle ?	
+15	|What are the other features expected?
                       
 
 **Following Was The Information Obtained Through Basic Research And Customer Interaction**
@@ -42,17 +41,9 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * should be stable.
 
-* should be able to modify the changes in the castle(if any).
-
 * should be able to pick the materials accurately.
 
-* The Bot must be made safe.
-
-* The Bot must be affordable.
-
-* The Bot must be child friendly.
-
-* Maintaining the aesthetics of the product.
+* Maintaining the aesthetics of the castle built.
 
 ### Identify client's objectives
 Sl.no.|	Objectives
@@ -81,7 +72,7 @@ Aesthetics	|  0	|  0	          | 0	    | -         |  0
 ### Problem Definition Version 
 **1.1 Basic definition**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use  and should be aesthetic to the user.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and castle built should be aesthetic to the user.
 
 
 **1.2 Identify the constraints**
@@ -90,14 +81,26 @@ Design a castle building robot suitable for almost all the age groups which shou
 
 **b.**  The weight of the bot should not exceed 2.5 kg.
 
-**c.**  Use the provided resources wisely.
+**c.**  Use only the provided resources wisely.
+
+**d.** The bot should be in a crane shape.
 
 **Problem Definition Version 1.2**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. 
+> Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
+Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely. 
+
+**Functions :**
+
+* The bot should be controlled manually.
+* Two blocks must be placed simultaneously.
+* Attain evenness of the castle.
+* Build a castle of minimum of 5cm.
 
 **Problem Definition Version 1.3**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. It should include extra features like two blocks being placed simultaneously, base having a good grip with the ground for perfection to be maintained and attain evenness and allow the user to be alerted frequently about the movement of it. It should be terrain movable.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
+Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely. 
+It should include features like two blocks being placed simultaneously, having a good grip with the ground for perfection, attain evenness, allow the user to be alerted frequently about the movement of it. It should be terrain movable.
 
  
