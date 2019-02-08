@@ -72,7 +72,7 @@ Aesthetics	|  0	|  0	          | 0	    | -         |  0
 ### Problem Definition Version 
 **1.1 Basic definition**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in material,should be stable,should be able to pick the materials accurately,Maintain the aesthetics of the castle built.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in picking the material,should be stable,maintain the aesthetics of the castle built.
 
 
 **1.2 Identify the constraints**
@@ -83,23 +83,24 @@ Design a castle building robot suitable for almost all the age groups which shou
 
 **c.**  Use only the provided resources wisely.
 
-**d.** The bot should be in a crane shape.
+**d.** The bot should be of crane shape.
 
 **Problem Definition Version 1.2**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
-Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,The bot should be in a crane shape. 
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in picking the material,should be stable,maintain the aesthetics of the castle built.
+The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,the bot should be of crane shape. 
 
 **Functions :**
 
 * The bot should be controlled manually.
 * Two blocks must be placed simultaneously.
 * Attain evenness of the castle.
-* Build a castle of minimum of 5cm.
+* Build a castle of minimum of 5cm height.
 
 **Problem Definition Version 1.3**
 
-Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should be safe, portable, should be easy to use and should be aesthetic to the user. 
-Budget should be within Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,The bot should be in a crane shape. It should include features like two blocks being placed simultaneously, having a good grip with the ground for perfection, attain evenness, allow the user to be alerted frequently about the movement of it. It should be terrain movable.
+Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in picking the material,should be stable,maintain the aesthetics of the castle built.
+The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg and use only the provided resources wisely,the bot should be of crane shape. 
+It should include features like two blocks being placed simultaneously, having a good grip with the ground for perfection, attain evenness, allow the user to be alerted frequently about the movement of it. It should be terrain movable.
 
  
