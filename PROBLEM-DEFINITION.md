@@ -77,7 +77,7 @@ Aesthetics	|  0	|  0	          | 0	    | -         |  0
 ### Problem Definition Version 
 **1.1 Basic definition**
 
-Design a caste building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user.
+Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user.
 
 
 **1.2 Identify the constraints**
@@ -90,10 +90,10 @@ Design a caste building robot suitable for almost all the age groups which shoul
 
 **Problem Definition Version 1.2**
 
-Design a castle building robot for almost all age groups which should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. 
+Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. 
 
 **Problem Definition Version 1.3**
 
-Design a castle building robot for almost all age groups which should be safe, portable, should be easy to use and should be aesthetic to the user which can include extra features like two blocks being placed simultaneously, base having a good grip with the ground for perfection to be maintained and attain evenness and allow the user to be alerted frequently about the movement of it with the total bot budget of Rs.4000  and weight not exceeding 2.5 kg and use the resources provided wisely. It should be terrain movable.
+Design a castle building robot suitable for almost all the age groups which should be safe, portable, should be easy to use and should be aesthetic to the user with budget of Rs.4000, weight not exceeding 2.5 kg and use the provided resources wisely. It should include extra features like two blocks being placed simultaneously, base having a good grip with the ground for perfection to be maintained and attain evenness and allow the user to be alerted frequently about the movement of it. It should be terrain movable.
 
  
