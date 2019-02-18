@@ -1,5 +1,5 @@
-Concept Generation
-PROBLEM DEFINITION
+# **Concept Generation**
+## PROBLEM DEFINITION
 Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly, should maintain accuracy in picking the material, should be stable, maintain the aesthetics of the castle built. The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, use only the provided resources wisely, dimensions of the bot should be minimum of 30X45X50, dimensions of the castle should be minimum of 30X30X30, accept only fixed shape(cube) of the blocks. Bot must alert the user frequently if at all the castle blocks fall ,the bot should be controlled manually, two blocks must be placed simultaneously, attain evenness of the castle, build a castle of minimum of 5 cm height, control range of the bot should be minimum of 10 m, place the castle building material one above the other.
 Listing out the input and output of the system
 
@@ -27,8 +27,8 @@ sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 2.|Communication with the controller|Wired connection|Wireless connection|App based communication|PC communication ![5](https://user-images.githubusercontent.com/47054459/52971242-be4c3d80-33dc-11e9-9d07-132ea3eb4295.jpg)|
 3.|Grasp the block|Mechanical picker|Hand grasp ![6](https://user-images.githubusercontent.com/47054459/52971313-fd7a8e80-33dc-11e9-8bbe-fcabd22981c7.jpg)|Bent Rake|	
 4.|Movement|wheels ![7](https://user-images.githubusercontent.com/47054459/52971377-3e72a300-33dd-11e9-8c34-6417f68244bb.jpg)|Track system ![8](https://user-images.githubusercontent.com/47054459/52971549-d7a1b980-33dd-11e9-9a11-88fbf4c76ba5.jpg)|hexa walking mechanism ![9](https://user-images.githubusercontent.com/47054459/52971598-15064700-33de-11e9-92e1-f3b6fc00c907.jpg)|	
-5.|Alert the user|Visual screen ![10](https://user-images.githubusercontent.com/47054459/52971681-5c8cd300-33de-11e9-9a8c-cd7bc946ff82.jpg)|Audio|Beep|	
-6.|Power source|Electricity|Pedal driven ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)|Horse engine|Battery(manually)
+5.|Alert the user|Visual screen |Audio|Beep|	
+6.|Power source|Electricity|Pedal driven ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)|Horse engine|Battery(manually) ![21](https://user-images.githubusercontent.com/47054459/52972141-dd000380-33df-11e9-93eb-ebd0c5989c0d.jpg)
 7.|Rotation|Bevel gear ![14](https://user-images.githubusercontent.com/47054459/52971813-dfae2900-33de-11e9-8f78-93ebae8a92f0.jpg)|Worm gear ![13](https://user-images.githubusercontent.com/47054459/52971782-c2795a80-33de-11e9-8df1-79ac9a714799.jpg)||		
 8.|Linear movement (transverse movement)|Linear cylinder|Rack and pinion arrangement ![15](https://user-images.githubusercontent.com/47054459/52971890-16843f00-33df-11e9-9119-daece25a8d32.jpg)|Screw nut mechanism	 
 9.|Accepting signals|IR sensors ![16](https://user-images.githubusercontent.com/47054459/52971932-39aeee80-33df-11e9-9f3a-392629241fa2.jpg)|Ultrasound ![17](https://user-images.githubusercontent.com/47054459/52971965-5b0fda80-33df-11e9-95f9-5f495602950b.jpg)|Bluetooth ![18](https://user-images.githubusercontent.com/47054459/52972012-77ac1280-33df-11e9-84de-871cb1696428.jpg)|wifi ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)
