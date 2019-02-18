@@ -24,6 +24,10 @@ Listing out the input and output of the system
 * 	Control range of the bot should be minimu m of 10 m.
 * 	Place the castle building material one above the other.
 
+## **FUNCTIONAL TREE :**
+
+![screenshot 25](https://user-images.githubusercontent.com/47136173/52973083-f22a6180-33e2-11e9-92ba-61d8bca8eba7.png)
+
 ## MORPHOLOGICAL CHART :
 
 sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4 
@@ -37,6 +41,11 @@ sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 7.|Rotation|Bevel gear ![14](https://user-images.githubusercontent.com/47054459/52971813-dfae2900-33de-11e9-8f78-93ebae8a92f0.jpg)|Worm gear ![13](https://user-images.githubusercontent.com/47054459/52971782-c2795a80-33de-11e9-8df1-79ac9a714799.jpg)||		
 8.|Linear movement (transverse movement)|Linear cylinder|Rack and pinion arrangement ![15](https://user-images.githubusercontent.com/47054459/52971890-16843f00-33df-11e9-9119-daece25a8d32.jpg)|Screw nut mechanism	 
 9.|Accepting signals|IR sensors ![16](https://user-images.githubusercontent.com/47054459/52971932-39aeee80-33df-11e9-9f3a-392629241fa2.jpg)|Ultrasound ![17](https://user-images.githubusercontent.com/47054459/52971965-5b0fda80-33df-11e9-95f9-5f495602950b.jpg)|Bluetooth ![18](https://user-images.githubusercontent.com/47054459/52972012-77ac1280-33df-11e9-84de-871cb1696428.jpg)|wifi ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)
+
+## **CONCEPT DESIGN 1 :** 
+## **CONCEPT DESIGN 2 :**
+## **CONCEPT DESIGN 3 :**
+## **CONCEPT DESIGN 4 :**
 				
 				
 
