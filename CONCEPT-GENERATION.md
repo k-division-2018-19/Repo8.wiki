@@ -11,11 +11,11 @@ Listing out the input and output of the system
 2.|Blocks(material)|Castle built
 3.|Code(data)|Alerting the user about the movement of the bot.
 
-## BLACK BOX :
+# BLACK BOX :
 
 ![screenshot 26](https://user-images.githubusercontent.com/47136173/52972749-db373f80-33e1-11e9-936b-821c6c9f69b8.png)
 
-## FUNCTIONS :
+# FUNCTIONS :
 * Alert the user frequently if at all the castle blocks fall.
 * 	The bot should be controlled manually.
 * 	Single block must be placed at a time.
@@ -24,11 +24,16 @@ Listing out the input and output of the system
 * 	Control range of the bot should be minimu m of 10 m.
 * 	Place the castle building material one above the other.
 
-## **FUNCTIONAL TREE :**
+# **FUNCTIONAL TREE :**
 
 ![screenshot 25](https://user-images.githubusercontent.com/47136173/52973083-f22a6180-33e2-11e9-92ba-61d8bca8eba7.png)
 
-## MORPHOLOGICAL CHART :
+# **GLASS BOX DESIGNING :**
+
+![screenshot 29](https://user-images.githubusercontent.com/47136574/53001765-6e5b8e00-3451-11e9-8809-dffaf20ea6ba.png)
+
+
+# **MORPHOLOGICAL CHART :**
 
 sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4 
 -|-|-|-|-|-
@@ -42,19 +47,19 @@ sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 8.|Linear movement (transverse movement)|Linear cylinder|Rack and pinion arrangement ![15](https://user-images.githubusercontent.com/47054459/52971890-16843f00-33df-11e9-9119-daece25a8d32.jpg)|Screw nut mechanism	 
 9.|Accepting signals|IR sensors ![16](https://user-images.githubusercontent.com/47054459/52971932-39aeee80-33df-11e9-9f3a-392629241fa2.jpg)|Ultrasound ![17](https://user-images.githubusercontent.com/47054459/52971965-5b0fda80-33df-11e9-95f9-5f495602950b.jpg)|Bluetooth ![18](https://user-images.githubusercontent.com/47054459/52972012-77ac1280-33df-11e9-84de-871cb1696428.jpg)|wifi ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)
 
-## **CONCEPT DESIGN 1 :** 
+# **CONCEPT DESIGN 1 :** 
 
 ![1](https://user-images.githubusercontent.com/47136574/52999807-c348d580-344c-11e9-9527-ff5ade332218.jpg)
 
-## **CONCEPT DESIGN 2 :**
+# **CONCEPT DESIGN 2 :**
 
 ![3](https://user-images.githubusercontent.com/47136574/53000780-23407b80-344f-11e9-9224-2cc4abbcb1be.jpg)
 
-## **CONCEPT DESIGN 3 :**
+# **CONCEPT DESIGN 3 :**
 
 ![scanner_20190219_135834](https://user-images.githubusercontent.com/47136574/53000725-0441e980-344f-11e9-99d7-ec5d58832938.jpg)
 
-## **CONCEPT DESIGN 4 :**
+# **CONCEPT DESIGN 4 :**
 
 ![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 				
