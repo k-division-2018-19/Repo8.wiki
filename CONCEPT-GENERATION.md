@@ -43,7 +43,12 @@ sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 9.|Accepting signals|IR sensors ![16](https://user-images.githubusercontent.com/47054459/52971932-39aeee80-33df-11e9-9f3a-392629241fa2.jpg)|Ultrasound ![17](https://user-images.githubusercontent.com/47054459/52971965-5b0fda80-33df-11e9-95f9-5f495602950b.jpg)|Bluetooth ![18](https://user-images.githubusercontent.com/47054459/52972012-77ac1280-33df-11e9-84de-871cb1696428.jpg)|wifi ![19](https://user-images.githubusercontent.com/47054459/52972046-93171d80-33df-11e9-9268-d198a056a3e4.jpg)
 
 ## **CONCEPT DESIGN 1 :** 
+
+![1](https://user-images.githubusercontent.com/47136574/52999807-c348d580-344c-11e9-9527-ff5ade332218.jpg)
+
 ## **CONCEPT DESIGN 2 :**
+
+
 ## **CONCEPT DESIGN 3 :**
 ## **CONCEPT DESIGN 4 :**
 				
