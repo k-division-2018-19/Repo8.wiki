@@ -16,13 +16,13 @@ Build a castle neatly|     9|     Datum|     -|     -|     +
 Stability|     8|     Datum|     --|     +|     ++
 Pick the material properly|     6|     Datum|     +|     -|     +
 User friendly|     5|     Datum|     -|     +|     -
-Aesthetics|     3|     Datum|     -|     -|     +
-+Score|      |      |     6|     13|     34
--Score|      |      |     33|     18|     5
-Total|      |     0|     -27|     -5|     29
+Aesthetics|     3|     Datum|     -|     +|     -
++Score|      |      |     6|     13|     36
+-Score|      |      |     33|     18|     3
+Total|      |     0|     -27|     -5|     33
 
 # 3.Justification
-
+# DESIGN IDEA 2
 ![3](https://user-images.githubusercontent.com/47136574/53000780-23407b80-344f-11e9-9224-2cc4abbcb1be.jpg)
 
 |Design Idea No.|Objective|Score given|Justification|
