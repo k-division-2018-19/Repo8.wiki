@@ -1,11 +1,56 @@
-## SUB SYSTEMS LIST : 
+## 1. Weights assigned to prioritized objectives
+
+Objectives|     Weightage
+-|-
+Build a castle neatly|     9
+Stability|     8
+Pick the material properly|     6
+User friendly|     5
+Aesthetics|     3
+
+## 2. Pugh Chart
+
+Objective|     Weightage|     Design 1|     Design 2|     Design 3|     Design 4
+-|-|-|-|-|-
+Build a castle neatly|     9|     Datum|     -|     -|     +
+Stability|     8|     Datum|     --|     +|     ++
+Pick the material properly|     6|     Datum|     +|     -|     +
+User friendly|     5|     Datum|     -|     +|     -
+Aesthetics|     3|     Datum|     -|     -|     +
++Score|      |      |     6|     13|     34
+-Score|      |      |     33|     18|     5
+Total|      |     0|     -27|     -5|     29
+
+## 6. SUB SYSTEMS LIST : 
 
 *  Controlling unit
 * Locomotary Unit 
 * Structural Unit
 * Castle assembling unit
 
-## INTERACTION DETAILS :
+##7.  Functional tree v/s Component hierarchy
+
+Sl.No.|Functional tree|Component hierarchy    
+-|-|-
+1.|Command acceptance:|
+-|Communicate with the controller|Mobile app/Joystick 
+-|Responding to the commands|Arduino   
+-|Accepting the commands|Arduino
+2.|     Motion of the bot:|
+-|     Move back and forth to check for cubes|     D.C motor
+-|     Set the target|     Arduino
+-|     Rotate left and right|     Actuator
+3.|     Pick the blocks:|
+-|     Sense the block|     IR sensor
+-|     Pick the required block|     Picking or grabbing tool
+-|     Sense cube shaped object of 10X10X10cm dimension|     Arduino
+4.|     Place the blocks:|
+-|     Rotate about the required angle|     Servo motor
+-|     Build a beautiful castle neatly|     Picking or grabbing tool
+-|     Accept the command|     Arduino
+-|     Place the blocks one above the other|     Picking or grabbing tool
+
+## 8.  INTERACTION DETAILS :
 
 ## INTERACTIONS BETWEEN THE SUBSYSTEMS
 
@@ -105,26 +150,5 @@ SPATIAL ARRANGEMENT|0|1|1
   
 **ASSEMBLING UNIT TO STRUCTURAL UNIT (SPATIAL ARRANGEMENT) :** Spatial arrangement involves nothing but the degrees of freedom and the linking which is present between the Locomotary , structural  and  Assembly unit. 
 
-**ASSEMBLING UNIT TO LOCOMOTARY UNIT (SPATIAL ARRANGEMENT) : **Spatial arrangement involves nothing but the degrees of freedom and the linking which is present between the Locomotary , structural  and  Assembly unit.
+**ASSEMBLING UNIT TO LOCOMOTARY UNIT (SPATIAL ARRANGEMENT) :** Spatial arrangement involves nothing but the degrees of freedom and the linking which is present between the Locomotary , structural  and  Assembly unit.
 
-## Functional tree v/s Component hierarchy
-
-Sl.No.|Functional tree|Component hierarchy    
--|-|-
-1.|Command acceptance:|    
-  |* Communicate with the controller|Mobile app/Joystick 
-  |* Responding to the commands|Arduino   
-  |* Accepting the commands|Arduino
-2.|     Motion of the bot:|
-  |     Move back and forth to check for cubes|     D.C motor
-  |     Set the target|     Arduino
-  |     Rotate left and right|     Actuator
-3.|     Pick the blocks:|
-  |     Sense the block|     IR sensor
-  |     Pick the required block|     Picking or grabbing tool
-  |     Sense cube shaped object of 10X10X10cm dimension|     Arduino
-4.|     Place the blocks:|
-  |     Rotate about the required angle|     Servo motor
-  |     Build a beautiful castle neatly|     Picking or grabbing tool
-  |     Accept the command|     Arduino
-  |     Place the blocks one above the other|     Picking or grabbing tool
