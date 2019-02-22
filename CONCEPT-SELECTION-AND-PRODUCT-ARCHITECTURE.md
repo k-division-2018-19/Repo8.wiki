@@ -55,7 +55,7 @@ Total|      |     0|     -27|     -5|     33
 
 
 # 4. SELECTED DESIGN 
-according pugh chart,selected design is number 4 
+according to pugh chart,selected design is number 4 
 ![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 
 # 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
