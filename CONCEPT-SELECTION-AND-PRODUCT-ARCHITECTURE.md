@@ -21,6 +21,10 @@ Aesthetics|     3|     Datum|     -|     -|     +
 -Score|      |      |     33|     18|     5
 Total|      |     0|     -27|     -5|     29
 
+## 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
+
+![main](https://user-images.githubusercontent.com/47136173/53226566-7578db00-36a1-11e9-81e8-3125d7d99bed.PNG)
+
 ## 6. SUB SYSTEMS LIST : 
 
 *  Controlling unit
@@ -28,7 +32,7 @@ Total|      |     0|     -27|     -5|     29
 * Structural Unit
 * Castle assembling unit
 
-##7.  Functional tree v/s Component hierarchy
+## 7.  Functional tree v/s Component hierarchy
 
 Sl.No.|Functional tree|Component hierarchy    
 -|-|-
