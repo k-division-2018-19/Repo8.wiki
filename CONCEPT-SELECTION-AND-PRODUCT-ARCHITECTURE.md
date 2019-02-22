@@ -15,8 +15,8 @@ Objective|     Weightage|     Design 1|     Design 2|     Design 3|     Design 4
 Build a castle neatly|     9|     Datum|     -|     -|     +
 Stability|     8|     Datum|     --|     +|     ++
 Pick the material properly|     6|     Datum|     +|     -|     +
-User friendly|     5|     Datum|     -|     +|     -
-Aesthetics|     3|     Datum|     -|     +|     -
+User friendly|     5|     Datum|     -|     +|     +
+Aesthetics|     3|     Datum|     -|     -|     -
 +Score|      |      |     6|     13|     36
 -Score|      |      |     33|     18|     3
 Total|      |     0|     -27|     -5|     33
