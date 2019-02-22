@@ -22,6 +22,9 @@ Aesthetics|     3|     Datum|     -|     -|     +
 Total|      |     0|     -27|     -5|     29
 
 # 3.Justification
+
+![3](https://user-images.githubusercontent.com/47136574/53000780-23407b80-344f-11e9-9224-2cc4abbcb1be.jpg)
+
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |02             |Build a castle neatly|-|Creating the app to control the movements may become bit complex. Whereas by using joystick we can build the castle neatly |
