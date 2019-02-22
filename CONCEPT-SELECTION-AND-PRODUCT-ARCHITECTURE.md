@@ -58,9 +58,13 @@ Total|      |     0|     -17|     -5|     33
 According to Pugh Chart,selected design is design number 4 
 ![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 
-# 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
+# FUNCTIONS AND SUB FUNCTIONS : 
 
 ![main 3](https://user-images.githubusercontent.com/47136173/53227058-203dc900-36a3-11e9-9687-b078902fbcf6.PNG)
+
+## CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS
+
+![4 main](https://user-images.githubusercontent.com/47136173/53235255-656bf600-36b7-11e9-990f-d1eebc8ad754.PNG)
 
 # 6. SUB SYSTEMS LIST : 
 
