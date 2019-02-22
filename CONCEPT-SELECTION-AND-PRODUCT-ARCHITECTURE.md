@@ -32,7 +32,7 @@ Total|      |     0|     -27|     -5|     33
 |               |Pick the material properly|+|As we have used robotic hand while picking the objects we need to have control over the fingers kind as well. But mechanical picker has advantage over that.|
 |               |User friendly|-|As we can control all the movements through smart gadgets it is more user-friendly.|
 |               |Aesthetics|-|Robotic arm involves joystick it makes bot aesthetic.|
-
+# DESIGN IDEA 3
 ![scanner_20190219_135834](https://user-images.githubusercontent.com/47136574/53000725-0441e980-344f-11e9-99d7-ec5d58832938.jpg)
 
 |Design Idea No.|Objective|Score given|Justification|
@@ -42,7 +42,7 @@ Total|      |     0|     -27|     -5|     33
 ||Pick the material properly|-|Robotic hand can build castle with more accuracy. Whereas in design 3, while carrying the objects rubberized metallic stick can lose the grip.|
 ||User friendly|+|Design 1 has robotic hand, And robotic hand involves more complexity than the rubberized metallic stick. So it is user friendly.|
 ||Aesthetics|-|This particular design has many electronic components. And those have to be kept above the motors. But in design 1 it has joystick which makes the bot to look cool.|
-
+# DESIGN IDEA 4
 ![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 
 |Design Idea No.|Objective|Score given|Justification|
