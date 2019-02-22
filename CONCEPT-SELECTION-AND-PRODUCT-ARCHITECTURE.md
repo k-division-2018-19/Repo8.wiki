@@ -20,6 +20,37 @@ Aesthetics|     3|     Datum|     -|     -|     +
 +Score|      |      |     6|     13|     34
 -Score|      |      |     33|     18|     5
 Total|      |     0|     -27|     -5|     29
+# Justification
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|02             |Build a castle neatly|-|Creating the app to control the movements may become bit complex. Whereas by using joystick we can build the castle neatly |
+|               |Stability|--|Using track system for the movement of the bot may decrease the stability.|
+|               |Pick the material properly|+|As we have used robotic hand while picking the objects we need to have control over the fingers kind as well. But mechanical picker has advantage over that.|
+|               |User friendly|-|As we can control all the movements through smart gadgets it is more user-friendly.|
+|               |Aesthetics|-|Robotic arm involves joystick it makes bot aesthetic.|
+
+
+
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|03|Build a castle neatly|-|As we have used metallic stick it can’t keep the objects one above the other exactly even though it picks the object neatly. |
+||Stability|+|As it has platform kind above the motors, all the components are placed perfectly. So this model is comparatively more stable. |
+||Pick the material properly|-|Robotic hand can build castle with more accuracy. Whereas in design 3, while carrying the objects rubberized metallic stick can lose the grip.|
+||User friendly|+|Design 1 has robotic hand, And robotic hand involves more complexity than the rubberized metallic stick. So it is user friendly.|
+||Aesthetics|-|This particular design has many electronic components. And those have to be kept above the motors. But in design 1 it has joystick which makes the bot to look cool.|
+
+
+|Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
+|04             |Build a castle neatly|+|This design has robotic arm which picks the objects perfectly and keeps at the required position.|
+|               |Stability|++|In this model simply a stand and a robotic arm makes the work done. So than datum it is more stable.|
+|               |Pick the material properly|+|As robotic arm involves gear mechanism, it picks the material properly.|
+|               |User friendly|+|this particular  design has robotic arm which is more user friendly while compared to robotic hand i.e. design1.|
+|               |Aesthetics|-|Design 1 involves joystick and robotic arm it makes bot aesthetic. |
+
+
+# 4.SELECTED DESIGN 
+according pugh chart,selected design is number 4 
 
 ## 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
 
