@@ -45,6 +45,8 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * Maintaining the aesthetics of the castle built.
 
+* Should be user friendly. 
+
 ### Identify client's objectives
 Sl.no.|	Objectives
 -|-
@@ -52,22 +54,25 @@ Sl.no.|	Objectives
 2	|accuracy of the castle material
 3	|stable
 4	|Aesthetics
+5       |User friendly
 
 **1.2 Pair wise comparison chart (PCC)**
 priority among various objects is set through a technique called pair-wise comparison chart(PCC) 
 
-Objectives|build a castle|accuracy|stable|Aesthetics|Score
--|-|-|-|-|-
-build castle neatly  	| -	|  1	          | 1	    |  1	|  3
-accuracy	|  0	| -	          | 0	    |  1	|  1
-stable	|  0	|  1	          | -       |  1        |  2
-Aesthetics	|  0	|  0	          | 0	    | -         |  0
+Objectives|build a castle|accuracy|stable|Aesthetics|User friendly|Score
+-|-|-|-|-|-|-
+build castle neatly  	| -	|  1	          | 1	    |       1|       1|       4  
+accuracy	|  0	| -	          | 0	    |  1	|       1|       2
+stable	|  0	|  1	          | -       |  1        |       1|      3
+Aesthetics	|  0	|  0	          | 0	    | -         |       0|       0
+User friendly|     0|     0|     0|     1|     -|     1
 
 **Rank the objectives in decreasing order of the importance**
  * Build a castle neatly
  * Pick the material properly.
  * stability
  * Aesthetics
+ * User friendly 
 
 ### Problem Definition Version 
 **1.1 Basic definition**
