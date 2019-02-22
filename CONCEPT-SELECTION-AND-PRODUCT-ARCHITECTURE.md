@@ -20,7 +20,7 @@ Aesthetics|     3|     Datum|     -|     -|     +
 +Score|      |      |     6|     13|     34
 -Score|      |      |     33|     18|     5
 Total|      |     0|     -27|     -5|     29
-# Justification
+# 3.Justification
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |02             |Build a castle neatly|-|Creating the app to control the movements may become bit complex. Whereas by using joystick we can build the castle neatly |
