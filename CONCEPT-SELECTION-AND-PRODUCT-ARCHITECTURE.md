@@ -40,7 +40,7 @@ Total|      |     0|     -27|     -5|     29
 ||User friendly|+|Design 1 has robotic hand, And robotic hand involves more complexity than the rubberized metallic stick. So it is user friendly.|
 ||Aesthetics|-|This particular design has many electronic components. And those have to be kept above the motors. But in design 1 it has joystick which makes the bot to look cool.|
 
-
+![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |04             |Build a castle neatly|+|This design has robotic arm which picks the objects perfectly and keeps at the required position.|
@@ -52,6 +52,7 @@ Total|      |     0|     -27|     -5|     29
 
 # 4. SELECTED DESIGN 
 according pugh chart,selected design is number 4 
+![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 
 # 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
 
