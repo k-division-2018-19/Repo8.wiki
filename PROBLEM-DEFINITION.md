@@ -41,7 +41,7 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 
 * should be stable.
 
-* should be able to pick the materials accurately.
+* should be able to pick the material properly.
 
 * Maintaining the aesthetics of the castle built.
 
@@ -51,7 +51,7 @@ Sl no.	|Observations and from lit.survey	|    Requirements
 Sl.no.|	Objectives
 -|-
 1	|build a castle neatly
-2	|accuracy of the castle material
+2	|Pick the material properly
 3	|stable
 4	|Aesthetics
 5       |User friendly
@@ -62,17 +62,17 @@ priority among various objects is set through a technique called pair-wise compa
 Objectives|build a castle|accuracy|stable|Aesthetics|User friendly|Score
 -|-|-|-|-|-|-
 build castle neatly  	| -	|  1	          | 1	    |       1|       1|       4  
-accuracy	|  0	| -	          | 0	    |  1	|       1|       2
+Pick the material properly	|  0	| -	          | 0	    |  1	|       1|       2
 stable	|  0	|  1	          | -       |  1        |       1|      3
 Aesthetics	|  0	|  0	          | 0	    | -         |       0|       0
 User friendly|     0|     0|     0|     1|     -|     1
 
 **Rank the objectives in decreasing order of the importance**
  * Build a castle neatly
- * Pick the material properly.
- * stability
- * Aesthetics
- * User friendly 
+ * Stable
+ * Pick the material properly
+ * User friendly
+ * Aesthetics 
 
 ### Problem Definition Version 
 **1.1 Basic definition**
