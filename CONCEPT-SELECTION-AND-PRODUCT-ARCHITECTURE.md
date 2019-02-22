@@ -1,4 +1,4 @@
-## 1. Weights assigned to prioritized objectives
+# 1. Weights assigned to prioritized objectives
 
 Objectives|     Weightage
 -|-
@@ -8,7 +8,7 @@ Pick the material properly|     6
 User friendly|     5
 Aesthetics|     3
 
-## 2. Pugh Chart
+# 2. Pugh Chart
 
 Objective|     Weightage|     Design 1|     Design 2|     Design 3|     Design 4
 -|-|-|-|-|-
@@ -20,6 +20,7 @@ Aesthetics|     3|     Datum|     -|     -|     +
 +Score|      |      |     6|     13|     34
 -Score|      |      |     33|     18|     5
 Total|      |     0|     -27|     -5|     29
+
 # 3.Justification
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
@@ -49,21 +50,21 @@ Total|      |     0|     -27|     -5|     29
 |               |Aesthetics|-|Design 1 involves joystick and robotic arm it makes bot aesthetic. |
 
 
-# 4.SELECTED DESIGN 
+# 4. SELECTED DESIGN 
 according pugh chart,selected design is number 4 
 
-## 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
+# 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
 
-![main](https://user-images.githubusercontent.com/47136173/53226566-7578db00-36a1-11e9-81e8-3125d7d99bed.PNG)
+![main 3](https://user-images.githubusercontent.com/47136173/53227058-203dc900-36a3-11e9-9687-b078902fbcf6.PNG)
 
-## 6. SUB SYSTEMS LIST : 
+# 6. SUB SYSTEMS LIST : 
 
 *  Controlling unit
 * Locomotary Unit 
 * Structural Unit
 * Castle assembling unit
 
-## 7.  Functional tree v/s Component hierarchy
+# 7.  Functional tree v/s Component hierarchy
 
 Sl.No.|Functional tree|Component hierarchy    
 -|-|-
@@ -85,7 +86,7 @@ Sl.No.|Functional tree|Component hierarchy
 -|     Accept the command|     Arduino
 -|     Place the blocks one above the other|     Picking or grabbing tool
 
-## 8.  INTERACTION DETAILS :
+# 8.  INTERACTION DETAILS :
 
 ## INTERACTIONS BETWEEN THE SUBSYSTEMS
 
@@ -146,7 +147,7 @@ DATA|1|1|0
 ENERGY|1|1|1
 SPATIAL ARRANGEMENT|0|1|1
 
-###JUSTIFICATION
+### JUSTIFICATION
 
 **STRUCTURAL UNIT TO CONTROLLING UNIT (ENERGY):** Since energy is neither created nor destroyed but can only  transformed from one form to another i.e. here from electrical energy to Mechanical energy. 
 
