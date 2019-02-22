@@ -30,7 +30,7 @@ Total|      |     0|     -27|     -5|     29
 |               |User friendly|-|As we can control all the movements through smart gadgets it is more user-friendly.|
 |               |Aesthetics|-|Robotic arm involves joystick it makes bot aesthetic.|
 
-
+![scanner_20190219_135834](https://user-images.githubusercontent.com/47136574/53000725-0441e980-344f-11e9-99d7-ec5d58832938.jpg)
 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
