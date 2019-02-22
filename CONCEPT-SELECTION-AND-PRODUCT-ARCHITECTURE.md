@@ -30,7 +30,7 @@ Total|      |     0|     -27|     -5|     33
 |02             |Build a castle neatly|-|Creating the app to control the movements may become bit complex. Whereas by using joystick we can build the castle neatly |
 |               |Stability|--|Using track system for the movement of the bot may decrease the stability.|
 |               |Pick the material properly|+|As we have used robotic hand while picking the objects we need to have control over the fingers kind as well. But mechanical picker has advantage over that.|
-|               |User friendly|-|As we can control all the movements through smart gadgets it is more user-friendly.|
+|               |User friendly|+|As we can control all the movements through smart gadgets it is more user-friendly.|
 |               |Aesthetics|-|Robotic arm involves joystick it makes bot aesthetic.|
 # DESIGN IDEA 3
 ![scanner_20190219_135834](https://user-images.githubusercontent.com/47136574/53000725-0441e980-344f-11e9-99d7-ec5d58832938.jpg)
@@ -55,7 +55,7 @@ Total|      |     0|     -27|     -5|     33
 
 
 # 4. SELECTED DESIGN 
-according to pugh chart,selected design is number 4 
+According to Pugh Chart,selected design is design number 4 
 ![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
 
 # 5. CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS : 
