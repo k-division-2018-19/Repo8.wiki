@@ -57,7 +57,7 @@ According to Pugh Chart,selected design is design number 4
 
 # FUNCTIONS AND SUB FUNCTIONS : 
 
-![main 3](https://user-images.githubusercontent.com/47136173/53227058-203dc900-36a3-11e9-9687-b078902fbcf6.PNG)
+![final 2](https://user-images.githubusercontent.com/47136173/53874618-cafda200-4028-11e9-92f7-e5806e8f17a6.PNG)
 
 ## CLUSTERING OF FUNCTIONS AND SUB FUNCTIONS
 
