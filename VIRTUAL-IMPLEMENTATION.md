@@ -25,6 +25,11 @@ SL.NO | MATERIAL | QUANTITY
 
 ![ss1f](https://user-images.githubusercontent.com/47136173/56516372-e892b680-6557-11e9-9e5b-e11022642ec0.PNG)
 
+## CIRCUIT DIAGRAM : 
+
+![IMG_20190506_032316](https://user-images.githubusercontent.com/47136173/57200887-9c5f6180-6fae-11e9-8432-47bb1d3fc2aa.jpg)
+
+
 ## FLOW CHART : 
 
 ![fc2](https://user-images.githubusercontent.com/47136173/56516454-12e47400-6558-11e9-869d-e91df21c3169.PNG)
