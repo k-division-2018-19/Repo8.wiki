@@ -1,7 +1,9 @@
 # SPRINT 3 :
 ## SUBSYSTEM NAME : 
  **PICK AND PLACE UNIT** 
+
 ## FABRICATION PLAN :
+Initially acrylic sheet is the main material required. Using the laser cutting technique the acrylic sheets are cut as the main 2 arms, 2 linkage arm, and one linkage holes are already being drilled in it of 4 mm . The main arms are connected to each other and one of it is connected to the servo motor and the other metallic servo is connected to the linkage. the mechanism we use here is the linkage + hook mechanism where a toy servo is connected to the hook present below.This is controlled using an app(mobile). Where one servo rotates the main arm . And the other one rotates the linkage .The third toy servo rotates the hook .this rotation takes place such a way that the given input is of 5 degree of angle.Once u tap the button the required there is an angle of five degree .  Hence all together when combined help in building a castle. 
  
 ## INTERACTION PHASE : 
 
