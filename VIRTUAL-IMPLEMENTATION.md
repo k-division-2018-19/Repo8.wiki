@@ -8,6 +8,15 @@
 
 ![fc1](https://user-images.githubusercontent.com/47136173/56516234-86d24c80-6557-11e9-8a25-c1de7192e66c.PNG)
 
+## BOM : 
+
+SL.NO | MATERIAL | QUANTITY
+-|-|-
+1|Arduino board|1
+2|Bluetooth module|1
+3|Male-female wire|4
+
+
 # SPRINT 2: LOCOMOTOTRY UNIT
 
 ## 3-D MODELLING : 
@@ -18,13 +27,49 @@
 
 ![fc2](https://user-images.githubusercontent.com/47136173/56516454-12e47400-6558-11e9-869d-e91df21c3169.PNG)
 
+## BOM : 
+
+SL.NO | MATERIAL | QUANTITY
+-|-|-
+1|Arduino board|1
+2|2 Channel relay|2
+3|DC Motor|4
+4|single stranded wire|4 m
+5|Metal base|1
+5|clamps|4
+6|Male female wires|10
+
 # SPRINT 3 : PICK AND PLACE : 
 
 ## FLOW CHART
 
 ![IMG-20190505-WA0035](https://user-images.githubusercontent.com/47136173/57197009-c77e8c80-6f7f-11e9-8ab6-bcb9fd628784.jpg)
 
-![IMG_20190505_212602](https://user-images.githubusercontent.com/47136173/57197109-d580dd00-6f80-11e9-9ef0-c0e5bc6eaa45.jpg)
+## BOM
+
+SL.NO | MATERIAL | QUANTITY
+-|-|-
+1|Arduino board|1
+2|Metallic servos|2
+3|Toy servo|1
+4|Hook|1
+5|Male-Male wires|12
+6|Acrylic Sheet 4 mm|8
+7|foam sheet 5 mm|25*25 cm
+8|M4 Nuts and bolts 75 mm|2
+9|M4 Nuts and bolts 20 mm|15
+10|M3 Nuts and bolts 15 mm|4
+11|M2 Nuts and bolts 20 mm|15
+12|M3 Nuts and bolts 20 mm|5
+13|M3 Nuts and bolts 15 mm|15
+
+
+
+ 
+
+
+
+
 
 
 
