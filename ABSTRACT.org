@@ -1,0 +1,6 @@
+* ABSTRACT   
+
+
+     We were basically assigned to design a castle build robot which could build a neat castle. So all we could do was design a castle building robot suitable for almost all the age groups above 8 years which should be able to build a castle neatly, should maintain accuracy in picking the material, should be stable, maintain the aesthetics of the castle built. The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, use only the provided resources wisely, dimensions of the bot should be minimum of diameter 15 cm , accept only fixed shape(cylinder) of the block. The bot should be controlled manually,only one blocks must be placed at a time, attain evenness of the castle, place the castle building material one above the other. Listing out the input and output of the system .
+
+          Basically what we designed was just a prototype but the same project when thought of in a large scale manner can create a lot more ease wherein the building technique will be now smarter. Since in the current more advancement creates labour gap we can use the castle building robot to make the best possible outcome. since it is manually controlled it is trust worthy too . Keeping all this in mind we could give our best in this model .
