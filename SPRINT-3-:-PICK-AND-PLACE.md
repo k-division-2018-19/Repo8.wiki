@@ -20,6 +20,13 @@ Initially acrylic sheet is the main material required. Using the laser cutting t
 
 ![HOOK](https://user-images.githubusercontent.com/47136173/57199960-d7f42e80-6fa2-11e9-9919-5377ac7a2b81.jpg)
 
- 
+## TESTING PHASE : 
 
- 
+The main target was to lift the blocks which one option was using the linkage mechanism, so the buttons in the authentication app we could do was 
+* 'f'-this thus moved the main arm in upward direction
+* 'g'- this helped in moving the main arm downward
+* 'h'-this in bringing the linkage in upward position 
+* 'i'-linkage downward position
+* 'j'-gripper in upward direction
+* 'k'-gripper in downward direction
+Hence , during the testing phase all of the above given commands worked accordingly and accepted all the commands using the Bluetooth module. 
