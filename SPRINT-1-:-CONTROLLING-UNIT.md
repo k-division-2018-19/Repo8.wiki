@@ -1,0 +1,19 @@
+# SPRINT 1 OVERVIEW
+
+## SUBSYSTEM NAME :
+**CONTROLLING UNIT**
+
+## FABRICATION PLAN : 
+**No fabrication plan was required since it was all the controlling unit and hence only the button position was to be altered.**
+
+## INTERACTION ASPECT DETAILS :
+
+## PROGRAM :
+
+![Screenshot (48)](https://user-images.githubusercontent.com/47136173/57199031-f86abb80-6f97-11e9-87ef-b66acca68b1d.png)
+
+## BUILT SUBSYSTEM PHOTO :
+
+![1 0](https://user-images.githubusercontent.com/47136173/57199038-13d5c680-6f98-11e9-8ccc-e2a0635f6cd3.jpg)
+
+
