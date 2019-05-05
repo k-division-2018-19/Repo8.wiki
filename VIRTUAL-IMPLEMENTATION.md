@@ -8,6 +8,8 @@
 
 ![fc1](https://user-images.githubusercontent.com/47136173/56516234-86d24c80-6557-11e9-8a25-c1de7192e66c.PNG)
 
+![1 0](https://user-images.githubusercontent.com/47136173/57198835-48944e80-6f95-11e9-902b-5c875e8e4071.jpg)
+
 ## BOM : 
 
 SL.NO | MATERIAL | QUANTITY
