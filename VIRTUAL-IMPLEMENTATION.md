@@ -41,6 +41,15 @@ SL.NO | MATERIAL | QUANTITY
 
 # SPRINT 3 : PICK AND PLACE : 
 
+## 3D MODELLING
+![Screenshot (44)](https://user-images.githubusercontent.com/47136173/57198605-5694a000-6f92-11e9-8066-a131443d9dcb.png)
+
+## HOOK SYSTEM
+
+### **MECHANISM: Hook mechanism**
+ 
+![Screenshot (46)](https://user-images.githubusercontent.com/47136173/57198742-09b1c900-6f94-11e9-86e9-b19ea4f89999.png)
+
 ## FLOW CHART
 
 ![IMG-20190505-WA0035](https://user-images.githubusercontent.com/47136173/57197009-c77e8c80-6f7f-11e9-8ab6-bcb9fd628784.jpg)
