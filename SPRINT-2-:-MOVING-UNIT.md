@@ -22,13 +22,5 @@ Initially we have used metal chassis which already has holes drilled in and prov
 
 ![B1](https://user-images.githubusercontent.com/47136173/57199423-53061680-6f9c-11e9-9070-aa317913862a.jpg)
 
-## TESTING PHASE : 
 
-Once we upload the program the command is accepted and the commands in the authentication app(mobile ) is as follows
-it accepts the command like
-* 'a' - FORWARD
-* 'b' - LEFT
-* 'c' - STOP
-* 'd' - RIGHT
-* 'e' - REVERSE  and works accordingly with 60 seconds of delay after each command.
 
