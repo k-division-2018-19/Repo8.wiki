@@ -61,7 +61,8 @@ sl.no|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 
 # **CONCEPT DESIGN 4 :**
 
-![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
+![scanner_20190503_191808](https://user-images.githubusercontent.com/47136173/57310422-6b467480-7107-11e9-8879-b07d1394484b.jpg)
+
 				
 				
 
