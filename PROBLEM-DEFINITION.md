@@ -6,7 +6,7 @@
 
 **Clients:** Mr. Manikanta 
 
-**Users:** All age groups.
+**Users:** All age groups above 8.
 
 sl.no|Questions such as	|This question helps the designer to
 |-|-|-
@@ -53,7 +53,7 @@ Sl.no.|	Objectives
 1	|build a castle neatly
 2	|Pick the material properly
 3	|stable
-4	|Aesthetics
+4	|Aesthetics of castle
 5       |User friendly
 
 **1.2 Pair wise comparison chart (PCC)**
@@ -88,32 +88,28 @@ Design a castle building robot suitable for almost all the age groups which shou
 
 **c.**  Use only the provided resources wisely.
 
-**d.** Dimensions of the bot should be minimum of 30 45 50.
- 
-**e.** Dimensions of the castle should be minimum of 30 30 30.
-
-**f.** Accept only fixed shape(cube) of the blocks.
+**d.** Accept only fixed shape(cylinder) of the blocks.
 
 **Problem Definition Version 1.2**
 
 Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in picking the material,should be stable,maintain the aesthetics of the castle built.
-The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, Use only the provided resources wisely, dimensions of the bot should be minimum of 30 45 50, dimensions of the castle should be minimum of 30 30 30, accept only fixed shape(cube) of the blocks.
+The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, Use only the provided resources wisely, accept only fixed shape(cylinder) of the blocks.
 
 **Functions :**
 
-* Alert the user frequently if at all the castle blocks fall. 
+
 * The bot should be controlled manually.
-* Two blocks must be placed simultaneously.
+* one blocks must be placed at a time.
 * Attain evenness of the castle.
 * Build a castle of minimum of 5 cm height.
-* Control range of the bot should be minimum of 10 m. 
+* Control range of the bot should be minimum of 10 cm. 
 * Place the castle building material one above the other. 
 
 **Problem Definition Version 1.3**
 
 Design a castle building robot suitable for almost all the age groups which should be able to build a castle neatly,should maintain accuracy in picking the material,should be stable,maintain the aesthetics of the castle built.
-The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, use only the provided resources wisely, dimensions of the bot should be minimum of 30 45 50, dimensions of the castle should be minimum of 30 30 30, accept only fixed shape(cube) of the blocks.
-Bot must alert the user frequently if at all the castle blocks fall,the bot should be controlled manually, two blocks must be placed simultaneously, attain evenness of the castle, build a castle of minimum of 5 cm height, control range of the bot should be minimum of 10 m, place the castle building material one above the other. 
+The cost of the bot should not exceed Rs.4000, weight not exceeding 2.5 kg, use only the provided resources wisely, accept only fixed shape(cylinder) of the blocks.
+Bot should be controlled manually, one blocks must be placed at a time, attain evenness of the castle, build a castle of minimum of 5 cm height, control range of the bot should be minimum of 10 cm, place the castle building material one above the other. 
 
 
  
