@@ -82,10 +82,13 @@ The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datash
 
 A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering. Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment.
 
+**There are many other components required which can be further estimated at the time of concept generation **
+
 ![jw](https://user-images.githubusercontent.com/47136574/52468695-7b55c300-2baf-11e9-9179-a4d4a53030d4.jpg)
 
 # Cost Estimation for the machine
-Looking at the market quality,efficiency,built quality and user friendliness of the product the machine would cost around 3000 to 4000 Rupees.
+
+**Looking at the market quality, efficiency, built quality and user friendliness of the product the machine would cost around 3000 to 4000 Rupees.**
 
 
 			
