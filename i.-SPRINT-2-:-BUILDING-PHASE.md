@@ -9,6 +9,11 @@ Initially we have used metal chassis which already has holes drilled in and prov
 
 ## INTERACTION ASPECTS : 
 
+There is interaction as follows 
+1. energy interaction
+2. material interaction
+3. data interaction
+
 ## PROGRAM : 
 
 ![Screenshot (55)](https://user-images.githubusercontent.com/47136173/57199377-dd01af80-6f9b-11e9-88b9-28987281ce6d.png)
