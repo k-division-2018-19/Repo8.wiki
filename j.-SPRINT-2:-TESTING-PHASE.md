@@ -10,8 +10,8 @@ it accepts the command like
 
 Functions|inputs for the function|procedure for checking function|Expected outputs|Attained output|DONE/NOT DONE
 -|-|-|-|-|-
-Forward|tap on forward button|ON|Bot should move forward|Bot moves forward|DONE
-Backward|tap on backward button|ON|Bot should move backward|Bot moves backward|DONE
-Left|tap on left button|ON|Bot should move left|Bot moves left|DONE
-Right|tap on right button|ON|Bot should move right|Bot moves right|DONE
-stop|tap on stop button|ON|Bot should stop|Bot stops|DONE
+FORWARD|tap on forward button|ON|Bot should move forward|Bot moves forward|DONE
+REVERSE|tap on backward button|ON|Bot should move backward|Bot moves backward|DONE
+LEFT|tap on left button|ON|Bot should move left|Bot moves left|DONE
+RIGHT|tap on right button|ON|Bot should move right|Bot moves right|DONE
+STOP|tap on stop button|ON|Bot should stop|Bot stops|DONE
