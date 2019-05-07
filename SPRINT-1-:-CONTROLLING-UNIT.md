@@ -16,4 +16,8 @@
 
 ![1 0](https://user-images.githubusercontent.com/47136173/57199038-13d5c680-6f98-11e9-8ccc-e2a0635f6cd3.jpg)
 
+## TESTING PHASE : 
+
+Working of this system was tested through first unit. Through first phase the working of this subsystem was checked , the buttons showed accuracy.
+
 
