@@ -6,7 +6,7 @@
 
 ## FLOW CHART : 
 
-![fc1](https://user-images.githubusercontent.com/47136173/56516234-86d24c80-6557-11e9-8a25-c1de7192e66c.PNG)
+![Screenshot (77)](https://user-images.githubusercontent.com/47136173/57307882-f7a26880-7102-11e9-9e4f-a7355a4adff8.png)
 
 ![1 0](https://user-images.githubusercontent.com/47136173/57198835-48944e80-6f95-11e9-902b-5c875e8e4071.jpg)
 
@@ -32,7 +32,7 @@ SL.NO | MATERIAL | QUANTITY
 
 ## FLOW CHART : 
 
-![fc2](https://user-images.githubusercontent.com/47136173/56516454-12e47400-6558-11e9-869d-e91df21c3169.PNG)
+![Screenshot (80)](https://user-images.githubusercontent.com/47136173/57307896-fc671c80-7102-11e9-88c1-da4f4ed20a6b.png)
 
 ## BOM : 
 
@@ -59,7 +59,7 @@ SL.NO | MATERIAL | QUANTITY
 
 ## FLOW CHART
 
-![IMG-20190505-WA0035](https://user-images.githubusercontent.com/47136173/57197009-c77e8c80-6f7f-11e9-8ab6-bcb9fd628784.jpg)
+![Screenshot (71)](https://user-images.githubusercontent.com/47136173/57307902-fe30e000-7102-11e9-85c1-67994450e9bf.png)
 
 ## BOM
 
