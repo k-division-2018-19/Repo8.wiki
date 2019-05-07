@@ -52,8 +52,10 @@ Total|      |     0|     -17|     -5|     33
 
 
 # 4. SELECTED DESIGN 
+
 According to Pugh Chart,selected design is design number 4 
-![scanner_20190219_134153](https://user-images.githubusercontent.com/47136574/53000689-ef655600-344e-11e9-933e-663a4bfc9fee.jpg)
+
+![scanner_20190503_191808](https://user-images.githubusercontent.com/47136173/57329433-60083e80-7131-11e9-91c0-aa867fe92ca4.jpg)
 
 # FUNCTIONS AND SUB FUNCTIONS : 
 
