@@ -23,7 +23,7 @@ SL.NO | MATERIAL | QUANTITY
 
 ## 3-D MODELLING : 
 
-![ss1f](https://user-images.githubusercontent.com/47136173/56516372-e892b680-6557-11e9-9e5b-e11022642ec0.PNG)
+![Screenshot (85)](https://user-images.githubusercontent.com/47136173/57310187-fd9a4880-7106-11e9-8b03-6fcb9f63c4d3.png)
 
 ## CIRCUIT DIAGRAM : 
 
