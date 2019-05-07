@@ -6,7 +6,7 @@
 
 ## FLOW CHART :
 
-![IMG-20190506-WA0002](https://user-images.githubusercontent.com/47136173/57200847-61f5c480-6fae-11e9-94f4-7553d301b906.jpg)
+![Screenshot (82)](https://user-images.githubusercontent.com/47136173/57307785-cde94180-7102-11e9-807d-dd70e7f2e00d.png)
 
 ## CIRCUIT DIAGRAM :
 
