@@ -72,12 +72,11 @@ Sl. No.|	Components/Parts used|	Mechanisms/Working principal identified	|Links
 
 ### Materials Description:
 
-**Arduino UNO**
+**Arduino MEGA**
 
-The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source micro controller board based on the Microchip ATmega328P micro controller. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega is compatible with most shields designed for the Arduino Duemilanove or Diecimila.
 
-![au](https://user-images.githubusercontent.com/47136574/52468357-82300600-2bae-11e9-9c46-cfdbddd5f26f.jpg)
-
+![AM](https://user-images.githubusercontent.com/47136173/57324709-0a7a6480-7126-11e9-9198-1656450a6306.jpg)
 
 **Jumper wires**
 
