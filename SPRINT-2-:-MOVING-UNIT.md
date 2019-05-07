@@ -16,6 +16,7 @@ Initially we have used metal chassis which already has holes drilled in and prov
 
 ![Screenshot (56)](https://user-images.githubusercontent.com/47136173/57199392-015d8c00-6f9c-11e9-8d48-6bf2cb42dcc0.png)
 
+![Screenshot (87)](https://user-images.githubusercontent.com/47136173/57311755-e14bdb00-7109-11e9-9341-f62b4f9fbefb.png)
 
 ## FINAL SPRINT IMAGE : 
 
@@ -29,5 +30,5 @@ it accepts the command like
 * 'b' - LEFT
 * 'c' - STOP
 * 'd' - RIGHT
-* 'e' - REVERSE  and works accordingly with 20 seconds of delay after each command.
+* 'e' - REVERSE  and works accordingly with 60 seconds of delay after each command.
 
