@@ -10,7 +10,7 @@
 
 ## CIRCUIT DIAGRAM :
 
-![IMG_20190505_224500](https://user-images.githubusercontent.com/47136173/57197673-d2d5b600-6f87-11e9-99d4-5ee8d110622c.jpg)
+![FC](https://user-images.githubusercontent.com/47136574/57349710-bd73ae00-7178-11e9-98b1-6f907f3ad19f.png)
 
 ## BILL OF MATERIAL : 
 
