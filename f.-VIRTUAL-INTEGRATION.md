@@ -28,7 +28,7 @@ SL.NO|MATERIAL|QUANTITY|DESCRIPTION|PARTS
 11|Toy servo|1|plastic geared|---
 12|Hook|1|metal|---
 13|Male-Male wires|12|---|---
-14|Acrylic Sheet 4 mm|6|5X28 , 5X18|---
+14|Acrylic Sheet 4 mm|6|5x28 , 5x18|---
 15|foam sheet 5 mm|1|25*25 cm|---
 16|M4 Nuts and bolts 75 mm|2|---|---
 17|M4 Nuts and bolts 20 mm|15|---|---
