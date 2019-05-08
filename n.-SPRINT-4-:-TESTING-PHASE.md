@@ -12,3 +12,4 @@ Functions|Planned inputS|procedure for checking function|Expected outputs|Attain
 Holds the block|press GRIP UP|ON|Hook should hold the block|Hook holds the block|DONE
 Releases the block|press GRIP DOWN|ON|Hook should release the block|Hook releases the block|DONE
 
+**REPORT** : WORKING
