@@ -15,6 +15,8 @@ There is interaction as follows
 3. data interaction
 
 Data interaction : Since in each of the unit passing from movement unit there is interaction of data where the signal is being transferred.
+
+
 Energy interaction : Since energy is neither created nor destroyed but can only transformed from one form to another i.e. here from electrical energy to Mechanical energy.
 
 ## PROGRAM : 
