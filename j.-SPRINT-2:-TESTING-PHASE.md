@@ -15,3 +15,5 @@ REVERSE|tap on backward button|ON|Bot should move backward|Bot moves backward|DO
 LEFT|tap on left button|ON|Bot should move left|Bot moves left|DONE
 RIGHT|tap on right button|ON|Bot should move right|Bot moves right|DONE
 STOP|tap on stop button|ON|Bot should stop|Bot stops|DONE
+
+**REPORT** : WORKING.
