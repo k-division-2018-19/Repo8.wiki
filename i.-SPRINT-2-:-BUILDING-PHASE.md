@@ -7,7 +7,10 @@
 
 Initially we have used metal chassis which already has holes drilled in and provides good support to the remaining subsystems. It is a metal chassis and hence more efficient and sustainable one . At the each end of the metal chassis 4 metal clamps are being attached using nuts and bolts,4 wheels are attached to the 60 rpm dc motor which is attached to each of the clamps and left open. These DC motor are in turn attached to two 2 channel relay and these channel relay has to be fabricated which is done by covering it with cardboard cover being painted and printed.
 
-## INTERACTION ASPECTS : 
+## INTERACTION ASPECTS :
+
+Data interaction : Since in each of the unit passing from controlling unit there is interaction of data where the signal is being transferred .
+
 
 There is interaction as follows 
 1. energy interaction
