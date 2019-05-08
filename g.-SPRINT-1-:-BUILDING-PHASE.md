@@ -9,6 +9,7 @@
 ## INTERACTION ASPECT DETAILS :
 
 Data interaction takes place.
+Energy interaction : Since energy is neither created nor destroyed but can only transformed from one form to another i.e. here from electrical energy to Mechanical energy.
 
 ## PROGRAM :
 
