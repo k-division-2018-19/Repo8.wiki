@@ -9,13 +9,13 @@ Initially we have used metal chassis which already has holes drilled in and prov
 
 ## INTERACTION ASPECTS :
 
-Data interaction : Since in each of the unit passing from controlling unit there is interaction of data where the signal is being transferred .
-
-
 There is interaction as follows 
 1. energy interaction
 2. material interaction
 3. data interaction
+
+Data interaction : Since in each of the unit passing from movement unit there is interaction of data where the signal is being transferred.
+Energy interaction : Since energy is neither created nor destroyed but can only transformed from one form to another i.e. here from electrical energy to Mechanical energy.
 
 ## PROGRAM : 
 
