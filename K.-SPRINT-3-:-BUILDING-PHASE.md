@@ -16,5 +16,5 @@ Initially acrylic sheet is the main material required. Using the laser cutting t
 
 ## FINAL SPRINT IMAGE :
 
-![Screenshot_2019-05-06-01-53-45-456_com whatsapp](https://user-images.githubusercontent.com/47136173/57199902-3ff64500-6fa2-11e9-930c-4cb0bfbf4736.png)
+![IMG_20190508_084847](https://user-images.githubusercontent.com/47136173/57347141-e55e1400-716e-11e9-87e7-d6614d7dc44d.jpg)
 
