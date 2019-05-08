@@ -5,3 +5,5 @@ The main target was to lift the blocks which one option was using the linkage me
 * 'g'- this helped in moving the main arm downward
 * 'h'-this in bringing the linkage in upward position 
 * 'i'-linkage downward position
+
+**REPORT** : WORKING.
