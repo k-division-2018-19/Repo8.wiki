@@ -7,6 +7,10 @@ Initially acrylic sheet is the main material required. Using the laser cutting t
  
 ## INTERACTION PHASE : 
 
+ENERGY INTERACTION : Since energy is neither created nor destroyed but can only transformed from one form to another i.e. here from electrical energy to Mechanical energy.
+
+DATA INTERACTION : Since in each of the unit passing from controlling unit there is interaction of data where the signal is being transferred
+
 ## PROGRAM : 
 
 ![Screenshot (63)](https://user-images.githubusercontent.com/47136173/57199840-944cf500-6fa1-11e9-8739-5dfaca3c4a14.png)
